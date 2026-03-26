@@ -1,5 +1,3 @@
-# Appendix A - AmigaPCI Memory Map
-
 The AmigaPCI memory map is a modification of the Amiga 1200 memory map. Some of the address space implemented occupies the Gayle PCMCIA register spaces. Gayle-like PCMCIA devices must not be added to the AmigaPCI.
 
 Address Start|Address End|Description
