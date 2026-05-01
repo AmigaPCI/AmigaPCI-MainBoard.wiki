@@ -136,7 +136,7 @@ The bridge supports non-burst and burst mode transfers. The transfer method sele
 
 # 3.2 DMA Transfers
 
-The bridge supports two modes of DMA transfers. The first is direct data transfer between the PCI device and a target device also on the PCI bus. The second is direct data transfer between the PCI device and a target device on the AmigaPCI bus. The value of the address bit on AD31 during a DMA request is used to condition the target bus of the DMA request. Since all PCI devices are configured in the space at or greater than $8000 0000, all DMA requests to the PCI bus will set address bit AS31 = 1. All devices on the AmigaPCI are at addresses less than $8000 0000. Thus, all DMA requests to the AmigaPCI will set address bit AD31 = 0.
+The bridge supports two modes of DMA transfers. The first is direct data transfer between the PCI device and a target device also on the PCI bus. The second is direct data transfer between the PCI device and a target device on the AmigaPCI bus. The value of the address bit on AD31 during a DMA request is used to condition the target bus of the DMA request. Since all PCI devices are configured in the space at or greater than $8000 0000, all DMA requests to the PCI bus will set address bit AD31 = 1. All devices on the AmigaPCI are at addresses less than $8000 0000. Thus, all DMA requests to the AmigaPCI will set address bit AD31 = 0.
 
 ## 3.2.1 DMA with AmigaPCI Devices
 
