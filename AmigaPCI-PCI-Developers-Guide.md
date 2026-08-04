@@ -58,7 +58,7 @@ $9FC1 0000|$9FC8 FFFF|Type 0 Configuration Space
 $9FC9 0000|$9FD0 FFFF|Reserved
 $9FD1 0000|$9FDF FFFF|Type 1 Configuration Space
 $9FE0 0000|$9FFF FFFF|I/O Expansion Space
-$A000 0000|$BFFF FFFF|Cache Line Expansion Space
+$A000 0000|$BFFF FFFF|Reserved (Prefetch Expansion Space)
 
 ## 2.2.1 PCI Memory Expansion Spaces
 There are two memory expansion spaces available to the PCI bus. The space a device is assigned to is determined by whether the PCI device supports cache line burst transfers. When a PCI device is configured, it may be placed in either space, but not both simultaneously. The memory space assigned will dictate the PCI bus commands issued during data transfer cycles.  
@@ -67,7 +67,8 @@ There are two memory expansion spaces available to the PCI bus. The space a devi
 Memory Read and Memory Write commands are posted to the PCI bus in this space. If an attempted cache burst transfer is initiated by the CPU, the cycle will be terminated with assertion of transfer burst inhibit. Devices not supporting cache line transfers should be placed in this space.  
 
 ### 2.2.1.2 Cache Line Expansion Space
-Memory Read, Memory Write, Memory Read Line, and Memory Write and Invalidate commands are posted to the PCI bus in this space. The exact PCI bus command will be determined by the current CPU cycle type. Devices supporting cache line transfers should be placed in this space.  
+This is for future consideration.  
+~~Memory Read, Memory Write, Memory Read Line, and Memory Write and Invalidate commands are posted to the PCI bus in this space. The exact PCI bus command will be determined by the current CPU cycle type. Devices supporting prefetch transfers should be placed in this space.~~  
 
 ## 2.2.2 I/O Space
 
